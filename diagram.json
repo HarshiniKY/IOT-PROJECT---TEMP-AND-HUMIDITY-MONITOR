@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "author": "Harshini KY",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 4.84, "attrs": {} },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": -18.9,
+      "left": -111,
+      "attrs": { "temperature": "27.8", "humidity": "65.5" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "dht1:SDA", "esp:4", "green", [ "v124.8", "h249.7", "v0" ] ],
+    [ "dht1:VCC", "esp:3V3", "red", [ "v19.2", "h-67.2", "v-153.6", "h144", "v67.2", "h0" ] ]
+  ],
+  "dependencies": {}
+}
